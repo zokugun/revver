@@ -201,7 +201,7 @@ Semantic Versioning (SemVer) Compatibility
 ------------------------------------------
 
 A RevVer version can be transformed to a SemVer and vice-versa without any loss of informations.
-The SemVer version will have the revision version mixed inside the orifinal version.
+The SemVer version will have the revision version mixed inside the original version.
 
 The RevVer version `1.2.3-beta.1+2713cd790272591a11f021f32e600289|26122012-beta.2+80d08167f6c1850b8b9bd77ca0415fe4` would become
 the SemVer version `1.2.3-beta.1.--26122012-beta.2+2713cd790272591a11f021f32e600289--80d08167f6c1850b8b9bd77ca0415fe4`.
