@@ -213,6 +213,11 @@ For each `<revision identifier>`,
    - any `<pre-release identifier>` that need to be compared numerically MUST be surrounded by `.` (except for the first and last one)
 - take the `<build>` and add it to the `<build>` with `--` as prefix
 
+### Required Version Terminator
+
+If a version has some prereleases like `1.2.3-beta.1.--26122012-beta.2`, then the release version MUST be terminated with a `<letter>`, like `1.2.3-beta.1.--26122012z`.
+So `1.2.3-beta.1.--26122012-beta.2` is less than `1.2.3-beta.1.--26122012z`. (`1.2.3-beta.1.--26122012-beta.2` is greater than `1.2.3-beta.1.--26122012`, without the terminator)
+
 Why Use Revision Versioning?
 ----------------------------
 
